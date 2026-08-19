@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>ORMNRH Report</title>
+  <style>
+    /* เต็มจอ ไม่มี scrollbar ซ้อน — ให้ iframe ด้านในจัดการ scroll ของตัวเองแทน */
+    html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #0071E3; }
+    iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <!-- หน้านี้แค่ฝัง ORMNRH Report (รันบน Google Apps Script) ไว้ใน iframe เต็มจอ เพื่อให้ URL bar
+       โชว์โดเมนนี้แทน script.google.com — ตัวแอปจริง/ข้อมูล/Sheets ยังเป็นของเดิมทั้งหมด ไม่มีอะไรเปลี่ยน
+       ฝั่งนั้นเลย repo นี้แยกเป็น public repo ต่างหากเพราะ GitHub Pages ต้องการ public repo
+       (ตัวโค้ดจริงของ ORMNRH Report อยู่ใน private repo sutthithep/ormnrh-report แยกต่างหาก) -->
+  <iframe
+    src="https://script.google.com/macros/s/AKfycbyq9HGoQVXpVJsTApzXSqcCfK-GX9xarGY8pcPvxZbkdLaKyfZRiY6o2gAYpVWgXiKy/exec"
+    title="ORMNRH Report"
+    allow="clipboard-write"
+  ></iframe>
+</body>
+</html>
